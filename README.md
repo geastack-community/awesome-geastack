@@ -56,7 +56,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 
 ### GeaJS
 - [GeaJS Website](https://geajs.com) - Gea for Web.
-- [GeaJS Repository](https://github.com/dashersw/gea) - Watch the GeaJS source code.
+- [GeaJS Repository](https://github.com/dashersw/gea) - Browse the GeaJS source code.
 
 ## Libraries and Plugins
 - [GeaStack Community Ecosystems](https://github.com/geastack-community/ecosystem) - Libraries and Plugins managed by the GeaStack community.
