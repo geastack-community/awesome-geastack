@@ -13,6 +13,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Testing](#testing)
 - [Templates](#templates)
 - [Tools](#tools)
+- [Articles and Media](#articles-and-media)
 
 ## Official Resources
 
@@ -60,6 +61,9 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
     - [Utilities](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/utils) - Helpful Utilities for Library Developers.
     - [Typing](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/typing) - Basic type library for using GeaJS.
     - [Webview](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geastack/desktop/webview) - Plugin for working with WebView on the desktop.
+
+## Articles and Media
+- [GeaStack builds native device interfaces in TypeScript, JSX and CSS](https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css) - Feature article on Adafruit Blog.
 
 ## Testing
 - [GeaPBT](https://github.com/geastack-community/geapbt) - Property-Based Testing for Gea.
