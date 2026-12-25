@@ -35,10 +35,21 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [CLI](https://github.com/geastack/cli) - `gea` command line tool and `create-geastack`.
 - [Skills](https://github.com/geastack/skills) - Agent skills for building GeaStack applications.
 
+### Platform Targets
+- [Apple](https://github.com/geastack/apple) - macOS and iOS native targets.
+- [Windows](https://github.com/geastack/windows) - Native Windows target.
+- [Android](https://github.com/geastack/android) - Native Android target.
+- [Linux](https://github.com/geastack/linux) - Native Linux desktop target.
+- [Pebble](https://github.com/geastack/pebble) - Native target for Pebble Time 2.
+
 ### Learning and Examples
 - [Examples](https://github.com/geastack/examples) - Todo app, Weather app, Counter app, and more examples. 
 - [Demos](https://github.com/geastack/demos) - Demonstration and showcase.
 - [Tutorials](https://github.com/geastack/tutorials) - Step-by-step tutorial.
+
+### Standalone Projects and Demos
+- [Skytail](https://github.com/geastack/skytail) - Three.js game running natively on Xbox.
+- [Amuse](https://github.com/geastack/amuse) - Real-time voice conversation app with animated AI characters for ESP32-S3.
 
 ### GeaJS
 - [GeaJS Website](https://geajs.com) - Gea for Web.
