@@ -79,7 +79,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [astro-island](https://github.com/geastack-community/astro-island) - Native Astro 7 renderer and compiler integration for GeaJS.
 
 ## Showcases
-- [CoyoPedal](https://github.com/dashersw/coyopedal) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
+- [CoyoPedal](https://github.com/dashersw/coyopedal) by [@dashersw](https://github.com/dashersw) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
 
 ## Supported Hardware
 - [Supported Boards List](https://github.com/geastack/targets#supported-boards) - The table of supported hardware listed in the README for `geastack/targets`.

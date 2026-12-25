@@ -20,7 +20,7 @@
 - [ ] The resource is directly relevant to GeaStack or GeaJS.
 - [ ] The resource meets the quality guidelines.
 - [ ] The link is publicly accessible and points to the appropriate destination.
-- [ ] The entry follows the existing `- [Name](URL) - Description.` format.
+- [ ] The entry follows the existing `- [Name](URL) - Description.` (or if the entry is in the `Showcases` section, follows the existing `- [Name](URL) by [@Author](Author Account URL) - Description.`) format.
 - [ ] The description starts with a capital letter and ends with a period.
 - [ ] The description is accurate, objective, and concise.
 - [ ] The entry is placed in the most relevant category.

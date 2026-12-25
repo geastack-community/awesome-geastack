@@ -52,7 +52,8 @@ The following resources should generally not be submitted:
 
 Please follow these formatting conventions when editing `README.md`:
 
-- Link Format: Use `- [Project Name](https://example.com) - Short description.`
+- Basic Link Format: Use `- [Project Name](https://example.com) - Short description.`
+- Showcases Section Format: Use `- [Project Name](https://github.com/example/project) by [@Author ID](https://github.com/example) - Short description.`
 - Capitalization and Punctuation: Capitalize the first word of the description and end it with a period.
 - Concise and Objective: Keep descriptions to one sentence. Avoid promotional language such as "best", "amazing", or "revolutionary".
 - Alphabetical Order: Add new entries in alphabetical order within their category, unless a specific order makes more sense.
@@ -84,7 +85,7 @@ Please follow these formatting conventions when editing `README.md`:
 - [ ] The resource is directly relevant to GeaStack or GeaJS.
 - [ ] The resource meets the quality guidelines.
 - [ ] The link is publicly accessible and points to the appropriate destination.
-- [ ] My entry follows the `- [Name](URL) - Description.` format.
+- [ ] My entry follows the `- [Name](URL) - Description.` (or if the entry is in the `Showcases` section, follows the existing `- [Name](URL) by [@Author](Author Account URL) - Description.`) format.
 - [ ] The description starts with a capital letter and ends with a period.
 - [ ] The description is accurate and objective.
 - [ ] I have added any new category to the `Contents` section if applicable.
