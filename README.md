@@ -1,0 +1,67 @@
+<div align="center">
+
+# Awesome GeaStack
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+A curated list of awesome GeaStack libraries, tools, extensions, and other resources.
+
+</div>
+
+## Contents
+- [Official Resources](#official-resources)
+- [Libraries and Plugins](#libraries-and-plugins)
+- [Testing](#testing)
+- [Templates](#templates)
+- [Tools](#tools)
+- [Contributing](#contributing)
+
+## Official Resources
+
+### Web and Social
+- [Website](https://geastack.com) - Website.
+- [Documentation](https://geastack.com/docs) - Documentation to know about GeaStack.
+- [Blog](https://geastack.com/blog) - Blog.
+- [Events](https://geastack.com/events) - Event Notifications.
+- [YouTube](https://www.youtube.com/@GeaStack) - YouTube Channel to watch demos, latest updates, and more.
+- [Discord](https://discord.com/invite/jWbsujXjWw) - Discord Server to communicate with other GeaStack fans.
+- [X](https://x.com/geastack) - X.
+- [LinkedIn](https://www.linkedin.com/company/geastack) - LinkedIn.
+
+### Core and Tooling Repositories
+- [GitHub](https://github.com/geastack) - GitHub Organization to contribute, read source code, and so on.
+- [Core](https://github.com/geastack/core) - Core framework packages for GeaStack applications.
+- [Targets](https://github.com/geastack/targets) - Native embedded targets for GeaStack.
+- [Simulator](https://github.com/geastack/simulator) - Web simulator and web target support for Gea applications.
+- [Compiler](https://github.com/geastack/compiler) - GeaStack compiler from TypeScript to C++.
+- [CLI](https://github.com/geastack/cli) - `gea` command line tool and `create-geastack`.
+- [Skills](https://github.com/geastack/skills) - Skills for developing GeaStack applications with AI.
+
+### Learning and Examples
+- [Examples](https://github.com/geastack/examples) - Example Repository.
+- [Demos](https://github.com/geastack/demos) - Demonstration Repository.
+- [Tutorials](https://github.com/geastack/tutorials) - Tutorial Repository.
+
+### GeaJS
+- [GeaJS Website](https://geajs.com) - Gea for Web.
+- [GeaJS Repository](https://github.com/dashersw/gea) - GeaJS Repository.
+
+## Libraries and Plugins
+- [GeaStack Community Ecosystems](https://github.com/geastack-community/ecosystem) - Libraries and Plugins managed by the GeaStack community.
+    - [Utilities](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/utils) - Helpful Utilities for Library Developers.
+    - [Typing](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/typing) - Basic type library for using GeaJS.
+    - [Webview](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geastack/desktop/webview) - Plugin for working with WebView on the desktop.
+
+## Testing
+- [GeaPBT](https://github.com/geastack-community/geapbt) - Property-Based Testing for Gea.
+
+## Templates
+- [Mixin Template](https://github.com/geastack-community/mixin-template) - GeaJS Mixin Library Template (You can use this through [create-mixin-gea](https://github.com/geastack-community/create-mixin-gea)).
+- [Plugin Template](https://github.com/geastack-community/gea-plugin-template) - GeaStack Compiler Plugin Template.
+
+## Tools
+- [zodiachain](https://github.com/geastack-community/zodiachain) - GeaJS-to-GeaStack source compatibility plugin for the GeaStack compiler.
+- [astro-island](https://github.com/geastack-community/astro-island) - Native Astro 7 renderer and compiler integration for GeaJS.
+
+## Contributing
+
+Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
