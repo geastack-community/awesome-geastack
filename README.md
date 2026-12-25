@@ -17,7 +17,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 ## Official Resources
 
 ### Web and Social
-- [Website](https://geastack.com) - Website.
+- [Website](https://geastack.com) - GeaStack Website.
 - [Documentation](https://geastack.com/docs) - Getting Started, embedded tutorial, building applications, api references, packages, and more.
 - [Blog](https://geastack.com/blog) - GeaStack Blog.
 - [Events](https://geastack.com/events) - Event Notifications.
@@ -42,7 +42,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 
 ### GeaJS
 - [GeaJS Website](https://geajs.com) - Gea for Web.
-- [GeaJS Repository](https://github.com/dashersw/gea) - GeaJS Repository.
+- [GeaJS Repository](https://github.com/dashersw/gea) - Watch the GeaJS source code.
 
 ## Libraries and Plugins
 - [GeaStack Community Ecosystems](https://github.com/geastack-community/ecosystem) - Libraries and Plugins managed by the GeaStack community.
