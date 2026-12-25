@@ -42,7 +42,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Apple](https://github.com/geastack/apple) - macOS and iOS native targets.
 - [Windows](https://github.com/geastack/windows) - Native Windows target.
 - [Android](https://github.com/geastack/android) - Native Android target.
-- [Linux](https://github.com/geastack/linux) - Native Linux desktop target.
+- [Linux](https://github.com/geastack/linux) - Native Linux application target supporting Raspberry Pi OS and Sailfish OS.
 - [Pebble](https://github.com/geastack/pebble) - Native target for Pebble Time 2.
 
 ### Learning and Examples
@@ -80,7 +80,6 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 
 ## Showcases
 - [CoyoPedal](https://github.com/dashersw/coyopedal) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
-
 
 ## Supported Hardware
 - [Supported Boards List](https://github.com/geastack/targets#supported-boards) - The table of supported hardwares listed in the README for `geastack/targets`.
