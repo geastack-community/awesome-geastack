@@ -15,7 +15,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Templates](#templates)
 - [Tools](#tools)
 - [Showcases](#showcases)
-- [Supported Boards](#supported-boards)
+- [Supported Hardware](#supported-hardware)
 
 ## Official Resources
 
