@@ -14,6 +14,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Templates](#templates)
 - [Tools](#tools)
 - [Showcases](#showcases)
+- [Supported Boards](#supported-boards)
 - [Articles and Media](#articles-and-media)
 
 ## Official Resources
@@ -79,6 +80,22 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 
 ## Showcases
 - [CoyoPedal](https://github.com/dashersw/coyopedal) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
+
+
+## Supported Hardware
+- [Supported Boards List](https://github.com/geastack/targets#supported-boards) - The table of supported hardwares listed in the README for `geastack/targets`.
+
+### Chips and SoCs
+- [ESP32](https://www.espressif.com/en/products/socs/esp32) - Product resources for the dual-core Wi-Fi and Bluetooth SoC by Espressif.
+- [ESP32-P4](https://www.espressif.com/en/products/socs/esp32-p4) - Product resources for the high-performance RISC-V SoC by Espressif.
+- [ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3) - Product resources for the AIoT Wi-Fi and BLE 5 SoC by Espressif.
+- [ESP32-S31](https://www.espressif.com/en/products/socs/esp32-s31) - Product resources for the dual-core RISC-V SoC by Espressif (see also the [Developer Platform](https://esp32-s31.espressif.com/en)).
+- [RP2350](https://www.raspberrypi.com/products/rp2350) - Product resources for the dual-architecture microcontroller by Raspberry Pi.
+
+### Development Boards
+- [CrowPanel Advance 5.0-inch](https://www.elecrow.com/crowpanel-advance-5-0-hmi-esp32-ai-display-800x480-ips-artificial-intelligent-touch-screen.html) - 5.0-inch 800×480 IPS touch HMI display powered by ESP32-S3.
+- [CrowPanel Advance 7.0-inch](https://www.elecrow.com/crowpanel-advance-7-hmi-esp32-ai-display-800x480-ai-ips-touch-screen.html) - 7.0-inch 800×480 IPS touch HMI display powered by ESP32-S3.
+- [CrowPanel Rotary 1.46-inch](https://www.elecrow.com/crowpanel-1-46inch-hmi-esp32-rotary-display-360-360-ips-round-touch-knob-screen.html) - 1.46-inch 360×360 round IPS touch knob display powered by ESP32-S3.
 
 ## Contributing
 
