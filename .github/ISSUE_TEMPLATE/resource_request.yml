@@ -1,0 +1,104 @@
+name: Resource Request
+description: Suggest a library, plugin, tool, project, or other resource for Awesome GeaStack.
+title: "Add [Resource Name]"
+labels:
+  - resource-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a resource for Awesome GeaStack!
+
+        Please review the contribution guidelines before submitting:
+        [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource Name
+      description: Enter the official name of the resource.
+      placeholder: Example Resource
+    validations:
+      required: true
+
+  - type: input
+    id: resource_url
+    attributes:
+      label: Resource URL
+      description: Provide a direct link to the project, documentation, or resource.
+      placeholder: https://github.com/example/project
+    validations:
+      required: true
+
+  - type: dropdown
+    id: resource_type
+    attributes:
+      label: Resource Type
+      description: Select the type that best describes this resource.
+      options:
+        - Library or Plugin
+        - Framework or UI Component
+        - Development Tool
+        - Hardware Integration or Driver
+        - Supported Development Board
+        - Application
+        - Showcase or Demonstration
+        - Template or Starter Project
+        - Tutorial or Documentation
+        - Article or Blog Post
+        - Video or Presentation
+        - Testing or Debugging Tool
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Suggested Category
+      description: Which existing README.md category or subsection should contain this resource?
+      placeholder: Libraries and Plugins
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Provide one concise, objective sentence describing the resource.
+      placeholder: A library for building reusable GeaStack components.
+    validations:
+      required: true
+
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Relevance
+      description: Explain how this resource relates to GeaStack or GeaJS and why it is useful.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: quality_checks
+    attributes:
+      label: Quality Checklist
+      description: Confirm that the suggested resource meets the contribution guidelines.
+      options:
+        - label: The resource is directly relevant to GeaStack or GeaJS.
+          required: true
+        - label: The resource has meaningful documentation or usage instructions.
+          required: true
+        - label: The resource is publicly accessible.
+          required: true
+        - label: The resource is not a duplicate of an existing entry.
+          required: true
+        - label: The description accurately represents the resource.
+          required: true
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Add any relevant details, compatibility information, or supporting links.
+    validations:
+      required: false

@@ -1,0 +1,50 @@
+name: Broken or Outdated Resource
+description: Report broken links, outdated information, or resources that no longer meet the contribution guidelines.
+title: "Report: [Resource Name]"
+labels:
+  - resource-maintenance
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping maintain Awesome GeaStack.
+
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource Name
+      description: Enter the name of the affected resource.
+    validations:
+      required: true
+
+  - type: input
+    id: resource_url
+    attributes:
+      label: Resource URL
+      description: Provide the URL currently listed in README.md.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Broken or inaccessible link
+        - Moved resource
+        - Outdated information
+        - Abandoned or unmaintained project
+        - Incorrect description
+        - Incorrect category
+        - Duplicate entry
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain the problem and provide a replacement URL or suggested correction if available.
+    validations:
+      required: true
