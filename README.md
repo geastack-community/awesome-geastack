@@ -10,12 +10,12 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 ## Contents
 - [Official Resources](#official-resources)
 - [Libraries and Plugins](#libraries-and-plugins)
+- [Articles and Media](#articles-and-media)
 - [Testing](#testing)
 - [Templates](#templates)
 - [Tools](#tools)
 - [Showcases](#showcases)
 - [Supported Boards](#supported-boards)
-- [Articles and Media](#articles-and-media)
 
 ## Official Resources
 
