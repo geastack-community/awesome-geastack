@@ -13,33 +13,32 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Testing](#testing)
 - [Templates](#templates)
 - [Tools](#tools)
-- [Contributing](#contributing)
 
 ## Official Resources
 
 ### Web and Social
 - [Website](https://geastack.com) - Website.
-- [Documentation](https://geastack.com/docs) - Documentation to know about GeaStack.
-- [Blog](https://geastack.com/blog) - Blog.
+- [Documentation](https://geastack.com/docs) - Getting Started, embedded tutorial, building applications, api references, packages, and more.
+- [Blog](https://geastack.com/blog) - GeaStack Blog.
 - [Events](https://geastack.com/events) - Event Notifications.
-- [YouTube](https://www.youtube.com/@GeaStack) - YouTube Channel to watch demos, latest updates, and more.
-- [Discord](https://discord.com/invite/jWbsujXjWw) - Discord Server to communicate with other GeaStack fans.
-- [X](https://x.com/geastack) - X.
-- [LinkedIn](https://www.linkedin.com/company/geastack) - LinkedIn.
+- [YouTube](https://www.youtube.com/@GeaStack) - GeaStack YouTube Channel to watch demos, latest updates, and more.
+- [Discord](https://discord.com/invite/jWbsujXjWw) - GeaStack Discord Server to communicate with other GeaStack fans.
+- [X](https://x.com/geastack) - GeaStack X Account.
+- [LinkedIn](https://www.linkedin.com/company/geastack) - GeaStack LinkedIn Account.
 
 ### Core and Tooling Repositories
-- [GitHub](https://github.com/geastack) - GitHub Organization to contribute, read source code, and so on.
-- [Core](https://github.com/geastack/core) - Core framework packages for GeaStack applications.
+- [GitHub](https://github.com/geastack) - GeaStack GitHub Organization to contribute, read source code, and so on.
+- [Core](https://github.com/geastack/core) - API, runtime, engine, reactivity and host abstractions for GeaStack applications.
 - [Targets](https://github.com/geastack/targets) - Native embedded targets for GeaStack.
 - [Simulator](https://github.com/geastack/simulator) - Web simulator and web target support for Gea applications.
 - [Compiler](https://github.com/geastack/compiler) - GeaStack compiler from TypeScript to C++.
 - [CLI](https://github.com/geastack/cli) - `gea` command line tool and `create-geastack`.
-- [Skills](https://github.com/geastack/skills) - Skills for developing GeaStack applications with AI.
+- [Skills](https://github.com/geastack/skills) - Agent skills for building GeaStack applications.
 
 ### Learning and Examples
-- [Examples](https://github.com/geastack/examples) - Example Repository.
-- [Demos](https://github.com/geastack/demos) - Demonstration Repository.
-- [Tutorials](https://github.com/geastack/tutorials) - Tutorial Repository.
+- [Examples](https://github.com/geastack/examples) - Todo app, Weather app, Counter app, and more examples. 
+- [Demos](https://github.com/geastack/demos) - Demonstration and showcase.
+- [Tutorials](https://github.com/geastack/tutorials) - Step-by-step tutorial.
 
 ### GeaJS
 - [GeaJS Website](https://geajs.com) - Gea for Web.
