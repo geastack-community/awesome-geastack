@@ -82,7 +82,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [CoyoPedal](https://github.com/dashersw/coyopedal) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
 
 ## Supported Hardware
-- [Supported Boards List](https://github.com/geastack/targets#supported-boards) - The table of supported hardwares listed in the README for `geastack/targets`.
+- [Supported Boards List](https://github.com/geastack/targets#supported-boards) - The table of supported hardware listed in the README for `geastack/targets`.
 
 ### Chips and SoCs
 - [ESP32](https://www.espressif.com/en/products/socs/esp32) - Product resources for the dual-core Wi-Fi and Bluetooth SoC by Espressif.
