@@ -13,6 +13,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Testing](#testing)
 - [Templates](#templates)
 - [Tools](#tools)
+- [Showcases](#showcases)
 - [Articles and Media](#articles-and-media)
 
 ## Official Resources
@@ -75,6 +76,9 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 ## Tools
 - [zodiachain](https://github.com/geastack-community/zodiachain) - GeaJS-to-GeaStack source compatibility plugin for the GeaStack compiler.
 - [astro-island](https://github.com/geastack-community/astro-island) - Native Astro 7 renderer and compiler integration for GeaJS.
+
+## Showcases
+- [CoyoPedal](https://github.com/dashersw/coyopedal) - Standalone guitar amp and effects pedal built on the Waveshare ESP32-S3-Touch-AMOLED-2.06.
 
 ## Contributing
 
