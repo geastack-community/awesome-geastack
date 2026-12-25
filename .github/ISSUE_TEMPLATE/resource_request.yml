@@ -10,7 +10,7 @@ body:
         Thank you for suggesting a resource for Awesome GeaStack!
 
         Please review the contribution guidelines before submitting:
-        [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+        [CONTRIBUTING.md](https://github.com/geastack-community/awesome-geastack/blob/main/CONTRIBUTING.md).
 
   - type: input
     id: resource_name
