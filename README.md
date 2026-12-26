@@ -20,17 +20,17 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 ## Official Resources
 
 ### Web and Social
-- [Website](https://geastack.com) - GeaStack Website.
-- [Documentation](https://geastack.com/docs) - Getting Started, embedded tutorial, building applications, api references, packages, and more.
-- [Blog](https://geastack.com/blog) - GeaStack Blog.
-- [Events](https://geastack.com/events) - Event Notifications.
-- [YouTube](https://www.youtube.com/@GeaStack) - GeaStack YouTube Channel to watch demos, latest updates, and more.
-- [Discord](https://discord.com/invite/jWbsujXjWw) - GeaStack Discord Server to communicate with other GeaStack fans.
+- [Website](https://geastack.com) - GeaStack website.
+- [Documentation](https://geastack.com/docs) - Getting started, embedded tutorial, building applications, API references, packages, and more.
+- [Blog](https://geastack.com/blog) - GeaStack blog.
+- [Events](https://geastack.com/events) - Event notifications.
+- [YouTube](https://www.youtube.com/@GeaStack) - GeaStack YouTube channel to watch demos, latest updates, and more.
+- [Discord](https://discord.com/invite/jWbsujXjWw) - GeaStack Discord server to communicate with other GeaStack fans.
 - [X](https://x.com/geastack) - GeaStack X Account.
-- [LinkedIn](https://www.linkedin.com/company/geastack) - GeaStack LinkedIn Account.
+- [LinkedIn](https://www.linkedin.com/company/geastack) - GeaStack LinkedIn account.
 
 ### Core and Tooling Repositories
-- [GitHub](https://github.com/geastack) - GeaStack GitHub Organization to contribute, read source code, and so on.
+- [GitHub](https://github.com/geastack) - GeaStack GitHub organization to contribute, read source code, and so on.
 - [Core](https://github.com/geastack/core) - API, runtime, engine, reactivity and host abstractions for GeaStack applications.
 - [Targets](https://github.com/geastack/targets) - Native embedded targets for GeaStack.
 - [Simulator](https://github.com/geastack/simulator) - Web simulator and web target support for Gea applications.
@@ -46,7 +46,7 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Pebble](https://github.com/geastack/pebble) - Native target for Pebble Time 2.
 
 ### Learning and Examples
-- [Examples](https://github.com/geastack/examples) - Todo app, Weather app, Counter app, and more examples. 
+- [Examples](https://github.com/geastack/examples) - Todo app, weather app, counter app, and more examples. 
 - [Demos](https://github.com/geastack/demos) - Demonstration and showcase.
 - [Tutorials](https://github.com/geastack/tutorials) - Step-by-step tutorial.
 
@@ -55,24 +55,24 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Amuse](https://github.com/geastack/amuse) - Real-time voice conversation app with animated AI characters for ESP32-S3.
 
 ### GeaJS
-- [GeaJS Website](https://geajs.com) - Gea for Web.
+- [GeaJS Website](https://geajs.com) - Gea for web.
 - [GeaJS Repository](https://github.com/dashersw/gea) - Browse the GeaJS source code.
 
 ## Libraries and Plugins
-- [GeaStack Community Ecosystems](https://github.com/geastack-community/ecosystem) - Libraries and Plugins managed by the GeaStack community.
-    - [Utilities](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/utils) - Helpful Utilities for Library Developers.
+- [GeaStack Community Ecosystems](https://github.com/geastack-community/ecosystem) - Libraries and plugins managed by the GeaStack community.
+    - [Utilities](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/utils) - Helpful utilities for library developers.
     - [Typing](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geajs/typing) - Basic type library for using GeaJS.
-    - [Webview](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geastack/desktop/webview) - Plugin for working with WebView on the desktop.
+    - [WebView](https://github.com/geastack-community/ecosystem/tree/main/ecosystems/geastack/desktop/webview) - Plugin for working with WebView on the desktop.
 
 ## Articles and Media
-- [GeaStack builds native device interfaces in TypeScript, JSX and CSS](https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css) - Feature article on Adafruit Blog.
+- [GeaStack builds native device interfaces in TypeScript, JSX and CSS](https://blog.adafruit.com/2026/12/07/geastack-builds-native-device-interfaces-in-typescript-jsx-and-css) - Feature article on Adafruit blog.
 
 ## Testing
 - [GeaPBT](https://github.com/geastack-community/geapbt) - Property-Based Testing for Gea.
 
 ## Templates
-- [Mixin Template](https://github.com/geastack-community/mixin-template) - GeaJS Mixin Library Template (You can use this through [create-mixin-gea](https://github.com/geastack-community/create-mixin-gea)).
-- [Plugin Template](https://github.com/geastack-community/gea-plugin-template) - GeaStack Compiler Plugin Template.
+- [Mixin Template](https://github.com/geastack-community/mixin-template) - GeaJS mixin library template (You can use this through [create-mixin-gea](https://github.com/geastack-community/create-mixin-gea)).
+- [Plugin Template](https://github.com/geastack-community/gea-plugin-template) - GeaStack compiler plugin template.
 
 ## Tools
 - [zodiachain](https://github.com/geastack-community/zodiachain) - GeaJS-to-GeaStack source compatibility plugin for the GeaStack compiler.
