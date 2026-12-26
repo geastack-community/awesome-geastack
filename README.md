@@ -46,11 +46,15 @@ A curated list of awesome GeaStack libraries, tools, extensions, and other resou
 - [Pebble](https://github.com/geastack/pebble) - Native target for Pebble Time 2.
 
 ### Learning and Examples
-- [Examples](https://github.com/geastack/examples) - Todo app, weather app, counter app, and more examples. 
+- [Examples](https://github.com/geastack/examples) - Todo app, weather app, counter app, and more examples.
 - [Demos](https://github.com/geastack/demos) - Demonstration and showcase.
 - [Tutorials](https://github.com/geastack/tutorials) - Step-by-step tutorial.
+- [Yule](https://github.com/geastack/yule) - Snow globes example on ESP32-S3.
+- [Lottie Demos](https://github.com/geastack/lottie-demos) - Application demos animated with Lottie.
 
 ### Standalone Projects and Demos
+- [Node Compat](https://github.com/geastack/node-compat) - Compiler support of `node:http` and friends.
+- [Gea3D](https://github.com/geastack/gea3d) - Native software 3D renderer.
 - [Skytail](https://github.com/geastack/skytail) - Three.js game running natively on Xbox.
 - [Amuse](https://github.com/geastack/amuse) - Real-time voice conversation app with animated AI characters for ESP32-S3.
 
